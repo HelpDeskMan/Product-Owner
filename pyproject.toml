@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azure-devops-story-quality-agent"
+version = "0.1.0"
+description = "Weekly Azure DevOps user story quality evaluator and report generator."
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "SAFe Product Owner Agent"}]
+
+[project.dependencies]
+requests = "*"
+python-dotenv = "*"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["azure_devops_agent"]
